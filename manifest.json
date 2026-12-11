@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "yeco.forever-jukebox",
+  "name": "Forever Jukebox",
+  "version": "1.0.0",
+  "author": "yeco",
+  "description": "Remix local music into continuous loops with a beat graph in the Omarchy bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Forever Jukebox",
+    "description": "Open Forever Jukebox Offline",
+    "category": "Media",
+    "allowMultiple": false
+  },
+  "license": "MIT"
+}
